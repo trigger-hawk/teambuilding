@@ -1,0 +1,6 @@
+{
+  "name": "Teambuilding Group Splitter",
+  "description": "Enterprise teambuilding automation platform. Balance 1000+ employees into balanced MS Teams groups with custom algorithms, drag-and-drop fine-tuning, and batch delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
